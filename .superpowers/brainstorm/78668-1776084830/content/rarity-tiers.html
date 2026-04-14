@@ -1,0 +1,100 @@
+<h2>동물 등급 재설계</h2>
+<p class="subtitle">기본 동물 안에서도 희귀도 분리 — 어떤 구조가 맞나요?</p>
+
+<div class="options">
+
+  <div class="option" data-choice="4tier" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>4단계 등급</h3>
+      <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;font-size:13px;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#475569;color:#e2e8f0;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">⬜ COMMON</span>
+          <span style="color:#94a3b8;">주변에서 흔히 보는 동물 (고양이, 강아지, 토끼...)</span>
+          <span style="color:#64748b;font-size:11px;">60%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#065f46;color:#34d399;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">🟩 UNCOMMON</span>
+          <span style="color:#94a3b8;">실제로 희귀한 동물 (아홀로틀, 퍼핀, 흰 공작...)</span>
+          <span style="color:#64748b;font-size:11px;">25%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#1e3a5f;color:#38bdf8;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">🔷 RARE</span>
+          <span style="color:#94a3b8;">현실 동물 + 속성/마법 결합 (화염 고양이...)</span>
+          <span style="color:#64748b;font-size:11px;">13%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#3b0764;color:#a78bfa;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">💜 UNIQUE</span>
+          <span style="color:#94a3b8;">완전 판타지 진화형 (고양이 드래곤, 구미호...)</span>
+          <span style="color:#64748b;font-size:11px;">2%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="5tier" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>5단계 등급 (포켓몬식)</h3>
+      <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;font-size:13px;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#475569;color:#e2e8f0;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">⬜ COMMON</span>
+          <span style="color:#94a3b8;">흔한 동물 (고양이, 강아지...)</span>
+          <span style="color:#64748b;font-size:11px;">50%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#065f46;color:#34d399;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">🟩 UNCOMMON</span>
+          <span style="color:#94a3b8;">희귀 실제 동물 (설표, 바다거북...)</span>
+          <span style="color:#64748b;font-size:11px;">30%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#1e3a5f;color:#38bdf8;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">🔷 RARE</span>
+          <span style="color:#94a3b8;">속성 변형 동물 (화염 여우...)</span>
+          <span style="color:#64748b;font-size:11px;">15%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#7c2d12;color:#fb923c;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">🟠 EPIC</span>
+          <span style="color:#94a3b8;">반판타지 진화형 (달빛 늑대...)</span>
+          <span style="color:#64748b;font-size:11px;">4%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="background:#3b0764;color:#a78bfa;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">💜 UNIQUE</span>
+          <span style="color:#94a3b8;">완전 판타지 진화형 (고양이 드래곤...)</span>
+          <span style="color:#64748b;font-size:11px;">1%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="section" style="margin-top:20px;">
+  <h3>언커먼 동물 예시 (실제 희귀 동물)</h3>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px;">
+    <div style="background:#0f172a;border:1px solid #065f46;border-radius:8px;padding:10px;text-align:center;">
+      <div style="font-size:28px;">🦎</div>
+      <div style="color:#34d399;font-size:11px;font-weight:700;">아홀로틀</div>
+      <div style="color:#64748b;font-size:10px;">멕시코 도롱뇽</div>
+    </div>
+    <div style="background:#0f172a;border:1px solid #065f46;border-radius:8px;padding:10px;text-align:center;">
+      <div style="font-size:28px;">🦤</div>
+      <div style="color:#34d399;font-size:11px;font-weight:700;">퍼핀</div>
+      <div style="color:#64748b;font-size:10px;">북극 바다오리</div>
+    </div>
+    <div style="background:#0f172a;border:1px solid #065f46;border-radius:8px;padding:10px;text-align:center;">
+      <div style="font-size:28px;">🐆</div>
+      <div style="color:#34d399;font-size:11px;font-weight:700;">설표</div>
+      <div style="color:#64748b;font-size:10px;">눈 표범</div>
+    </div>
+    <div style="background:#0f172a;border:1px solid #065f46;border-radius:8px;padding:10px;text-align:center;">
+      <div style="font-size:28px;">🦭</div>
+      <div style="color:#34d399;font-size:11px;font-weight:700;">흰돌고래</div>
+      <div style="color:#64748b;font-size:10px;">벨루가</div>
+    </div>
+    <div style="background:#0f172a;border:1px solid #065f46;border-radius:8px;padding:10px;text-align:center;">
+      <div style="font-size:28px;">🦚</div>
+      <div style="color:#34d399;font-size:11px;font-weight:700;">흰 공작</div>
+      <div style="color:#64748b;font-size:10px;">알비노 공작</div>
+    </div>
+  </div>
+</div>

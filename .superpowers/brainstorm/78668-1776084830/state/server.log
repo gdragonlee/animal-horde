@@ -1,0 +1,20 @@
+{"type":"server-started","port":61315,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:61315","screen_dir":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content","state_dir":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/state"}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/game-style.html"}
+{"source":"user-event","type":"click","text":"A\n    \n      아이들/방치형\n      앱을 켜놓지 않아도 동물들이 자동으로 성장. 가끔 접속해서 보상 수령 및 업그레이드. 포켓몬 GO 수집 + 방치형 RPG 스타일.\n      \n        낮은 진입 장벽\n        짧은 세션 플레이\n        오프라인 성장","choice":"idle","id":null,"timestamp":1776084933551}
+{"source":"user-event","type":"click","text":"A\n    \n      아이들/방치형\n      앱을 켜놓지 않아도 동물들이 자동으로 성장. 가끔 접속해서 보상 수령 및 업그레이드. 포켓몬 GO 수집 + 방치형 RPG 스타일.\n      \n        낮은 진입 장벽\n        짧은 세션 플레이\n        오프라인 성장","choice":"idle","id":null,"timestamp":1776084937059}
+{"source":"user-event","type":"click","text":"A\n    \n      아이들/방치형\n      앱을 켜놓지 않아도 동물들이 자동으로 성장. 가끔 접속해서 보상 수령 및 업그레이드. 포켓몬 GO 수집 + 방치형 RPG 스타일.\n      \n        낮은 진입 장벽\n        짧은 세션 플레이\n        오프라인 성장","choice":"idle","id":null,"timestamp":1776084937217}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/waiting-1.html"}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/art-style.html"}
+{"source":"user-event","type":"click","text":"🐱🐶🐻\n    \n    \n      A. 귀여운 픽셀아트\n      레트로 감성의 도트 그래픽. 16×16 ~ 32×32 스프라이트. 포켓몬/스타듀밸리 느낌.","choice":"cute-pixel","id":null,"timestamp":1776086435273}
+{"source":"user-event","type":"click","text":"🐱🐶🐻\n    \n    \n      A. 귀여운 픽셀아트\n      레트로 감성의 도트 그래픽. 16×16 ~ 32×32 스프라이트. 포켓몬/스타듀밸리 느낌.","choice":"cute-pixel","id":null,"timestamp":1776086436872}
+{"source":"user-event","type":"click","text":"🐱🐶🐻\n    \n    \n      A. 귀여운 픽셀아트\n      레트로 감성의 도트 그래픽. 16×16 ~ 32×32 스프라이트. 포켓몬/스타듀밸리 느낌.","choice":"cute-pixel","id":null,"timestamp":1776086437012}
+{"source":"user-event","type":"click","text":"🐱🐶🐻\n    \n    \n      A. 귀여운 픽셀아트\n      레트로 감성의 도트 그래픽. 16×16 ~ 32×32 스프라이트. 포켓몬/스타듀밸리 느낌.","choice":"cute-pixel","id":null,"timestamp":1776086437197}
+{"source":"user-event","type":"click","text":"🐱🐶🐻\n    \n    \n      A. 귀여운 픽셀아트\n      레트로 감성의 도트 그래픽. 16×16 ~ 32×32 스프라이트. 포켓몬/스타듀밸리 느낌.","choice":"cute-pixel","id":null,"timestamp":1776086437936}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/waiting-2.html"}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/core-loop.html"}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/rarity-system.html"}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/color-variants.html"}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/screen-layout.html"}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/rarity-tiers.html"}
+{"type":"screen-added","file":"/Users/gdragonlee/animal-horde/.superpowers/brainstorm/78668-1776084830/content/architecture.html"}
+{"type":"server-stopped","reason":"idle timeout"}

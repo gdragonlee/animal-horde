@@ -1,0 +1,63 @@
+<h2>핵심 게임 루프 설계</h2>
+<p class="subtitle">Section 1 of 3 — 코어 루프와 게임 흐름</p>
+
+<div class="mockup">
+  <div class="mockup-header">핵심 플레이 루프</div>
+  <div class="mockup-body">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:0;padding:16px;">
+
+      <!-- Loop steps -->
+      <div style="background:#1e293b;border:2px solid #38bdf8;border-radius:12px;padding:16px 28px;text-align:center;width:260px;">
+        <div style="font-size:24px;">📱</div>
+        <div style="font-weight:700;color:#38bdf8;margin-top:4px;">접속</div>
+        <div style="font-size:12px;color:#94a3b8;margin-top:4px;">오프라인 경과 시간 계산</div>
+      </div>
+      <div style="font-size:20px;color:#64748b;">↓</div>
+
+      <div style="background:#1e293b;border:2px solid #a78bfa;border-radius:12px;padding:16px 28px;text-align:center;width:260px;">
+        <div style="font-size:24px;">🎁</div>
+        <div style="font-weight:700;color:#a78bfa;margin-top:4px;">오프라인 보상 수령</div>
+        <div style="font-size:12px;color:#94a3b8;margin-top:4px;">동물들이 자동 생성한 재화 획득</div>
+      </div>
+      <div style="font-size:20px;color:#64748b;">↓</div>
+
+      <div style="background:#1e293b;border:2px solid #f472b6;border-radius:12px;padding:16px 28px;text-align:center;width:260px;">
+        <div style="font-size:24px;">🎰</div>
+        <div style="font-weight:700;color:#f472b6;margin-top:4px;">가챠 뽑기</div>
+        <div style="font-size:12px;color:#94a3b8;margin-top:4px;">재화 소비 → 랜덤 동물 획득</div>
+      </div>
+      <div style="font-size:20px;color:#64748b;">↓</div>
+
+      <div style="background:#1e293b;border:2px solid #34d399;border-radius:12px;padding:16px 28px;text-align:center;width:260px;">
+        <div style="font-size:24px;">🐾</div>
+        <div style="font-weight:700;color:#34d399;margin-top:4px;">동물 관리</div>
+        <div style="font-size:12px;color:#94a3b8;margin-top:4px;">도감 확인, 레벨업, 배치</div>
+      </div>
+      <div style="font-size:20px;color:#64748b;">↓</div>
+
+      <div style="background:#1e293b;border:2px solid #fbbf24;border-radius:12px;padding:16px 28px;text-align:center;width:260px;">
+        <div style="font-size:24px;">⏳</div>
+        <div style="font-weight:700;color:#fbbf24;margin-top:4px;">오프라인 대기</div>
+        <div style="font-size:12px;color:#94a3b8;margin-top:4px;">배치된 동물들이 자동으로 재화 생성</div>
+      </div>
+      <div style="font-size:20px;color:#64748b;">↺ 반복</div>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top:24px;">
+  <h3>Phase 1 범위 (지금 만들 것)</h3>
+  <ul>
+    <li>✅ 오프라인 진행 시스템 (앱 꺼도 재화 자동 생성)</li>
+    <li>✅ 가챠 시스템 (3등급: 일반 / 희귀 / 전설)</li>
+    <li>✅ 동물 도감 & 컬렉션 화면</li>
+    <li>✅ 동물 배치 & 관리 화면</li>
+    <li>✅ 기본 동물 20종 (현실 10종 + 판타지 진화형 10종)</li>
+  </ul>
+  <h3>Phase 2 (구조만 설계, 나중에 구현)</h3>
+  <ul>
+    <li>🔲 월드 맵 탐험</li>
+    <li>🔲 번식 시스템</li>
+    <li>🔲 진화 시스템 (현실 → 판타지)</li>
+  </ul>
+</div>
